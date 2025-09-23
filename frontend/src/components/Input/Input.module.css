@@ -1,0 +1,27 @@
+.container {
+    display: flex;
+    flex-direction: column;
+    gap: 0.5rem;
+    border: .1rem solid #222;
+    color: #222;
+    border-radius: 1rem;
+    background-color: white;
+    padding: 1rem;
+}
+
+.span {
+    font-weight: 600;
+}
+
+.input {
+    border: .1rem solid #ccc;
+    border-radius: .2rem;
+    padding: .2rem .4rem;
+    transition: border 0.3s, box-shadow .3s;
+    outline: none;
+}
+
+.input:focus {
+    border-color: #031463;
+    box-shadow: 0 0 4px rgba(93, 111, 189, 0.6);
+}
